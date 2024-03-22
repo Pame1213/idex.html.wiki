@@ -1,1 +1,2 @@
-Assesorias de derecho Penal ![](https://www.google.com/imgres?q=asesor%C3%ADas%20de%20derecho%20penal&imgurl=https%3A%2F%2Fguialegal.com%2Fwp-content%2Fuploads%2F2021%2F03%2FHonorarios_de_derecho_penal-scaled.jpg&imgrefurl=https%3A%2F%2Fguialegal.com%2Fblog%2Fderecho-penal%2Fhonorarios-profesionales-de-una-asesor-en-derecho-penal%2F&docid=R6E1OrN9EWXRgM&tbnid=vUIjeodmKKAw_M&vet=12ahUKEwik5cmKhImFAxWGKUQIHQmeAgAQM3oECHQQAA..i&w=2048&h=1365&hcb=2&ved=2ahUKEwik5cmKhImFAxWGKUQIHQmeAgAQM3oECHQQAA)
+Assesorias de derecho Penal 
+en esta pagina veremos estas ftos de los codigos penales
